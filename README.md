@@ -2,6 +2,10 @@
 
 A face-based **age, gender and ethnicity detector** trained on the [UTKFace](https://www.kaggle.com/datasets/jangedoo/utkface-new) dataset (my training project), extended with six internship tasks that reuse and build on the same pipeline, all in one Streamlit app.
 
+## Live app
+
+Open the app: (https://gender-detection-vish.streamlit.app)
+
 ## Run it
 ```bash
 git clone https://github.com/VishvaYadav/age-gender-detector.git
